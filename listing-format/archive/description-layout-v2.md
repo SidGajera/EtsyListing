@@ -1,3 +1,5 @@
+> ⚠️ ARCHIVED: superseded by `listing-format/universal-listing-format.md` (Aug 2026). Kept for reference only.
+
 DESCRIPTION LAYOUT — current locked version. Supersedes all earlier drafts.
 
 DELIVERY ORDER (NON NEGOTIABLE)

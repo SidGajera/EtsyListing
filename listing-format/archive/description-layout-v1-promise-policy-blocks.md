@@ -1,3 +1,5 @@
+> ⚠️ ARCHIVED: superseded by `listing-format/universal-listing-format.md` (Aug 2026). Kept for reference only.
+
 DESCRIPTION LAYOUT v2 (updated Aug 10, 2026 after competitor teardown + shop audit)
 
 ORDER OF BLOCKS IN EVERY LISTING:

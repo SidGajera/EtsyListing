@@ -1,3 +1,5 @@
+> ARCHIVED: superseded by INSTRUCTIONS.md at repo root. Kept for history only.
+
 WRITING STYLE RULES — locked by Jay. Updated Aug 10, 2026 (v3). Apply to ALL customer-facing copy: listings, titles, tags, shop copy, announcements, About page, FAQs, buyer messages, card inserts.
 
 1. NO DASH CHARACTERS IN SENTENCES. Never use em dash (—) or en dash (–) anywhere in customer-facing copy. They are the number one tell that copy was AI written. Replace with a comma, a period, or a colon.

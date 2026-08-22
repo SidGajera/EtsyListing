@@ -1,3 +1,5 @@
+> ARCHIVED: superseded by INSTRUCTIONS.md at repo root. Kept for history only.
+
 FAQ BLOCK (dash free, stone labels confirmed per listing before use)
 Q: Are these real stones? A: Yes. Lab grown diamonds are 100% real diamonds, identical to mined ones, and they ship with an IGI certificate when the listing says so. Moissanite is always labelled as moissanite. Coloured stones are labelled as lab created sapphire or the exact gemstone they are. We never blur the two.
 Q: Will it look like the photos? A: Yes. Custom and resized pieces get a free 3D preview for you to approve before we craft.

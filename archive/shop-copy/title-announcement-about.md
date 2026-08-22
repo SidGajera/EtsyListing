@@ -1,3 +1,5 @@
+> ARCHIVED: superseded by INSTRUCTIONS.md at repo root. Kept for history only.
+
 APPROVED SHOP COPY v3 (FINAL) — Aug 10, 2026. Field-mapped to Etsy "Shop basics" screen. Follows "Writing Style Rules (Locked)" doc: no em dashes, human tone, no reseller phrasing, no internal notes inside copy.
 
 TAGLINE (55-char limit, final, 52 chars):

@@ -1,3 +1,5 @@
+> ARCHIVED: superseded by INSTRUCTIONS.md at repo root. Kept for history only.
+
 # LUCENT CARAT LAB — UNIVERSAL LISTING FORMAT (Aug 2026)
 
 One format for every listing: rings, bands, bracelets, loose stones, studs, pendants.

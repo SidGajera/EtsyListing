@@ -1,4 +1,4 @@
-> ⚠️ ARCHIVED: superseded by `listing-format/universal-listing-format.md` (Aug 2026). Kept for reference only.
+> ⚠️ ARCHIVED: superseded by `INSTRUCTIONS.md` at repo root. Kept for history only.
 
 DESCRIPTION LAYOUT — current locked version. Supersedes all earlier drafts.
 

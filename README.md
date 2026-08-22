@@ -2,35 +2,30 @@
 
 Working documents for LucentCaratLab (lab grown diamond fine jewelry, Surat, India) Etsy listing strategy, copy rules, and shop audit.
 
+## Read this first
+
+**`INSTRUCTIONS.md`** is the single source of truth for every listing, every piece of shop copy, and every buyer-facing message. It consolidates the listing format, writing style rules, stone labeling rules, reusable blocks (FAQ, review message, attributes cheat sheet), shop-level copy patterns, and listing mechanics into one file. If anything anywhere else in this repo conflicts with `INSTRUCTIONS.md`, `INSTRUCTIONS.md` wins.
+
 ## Structure
 
 ```
-listing-format/
-  universal-listing-format.md      current, authoritative listing format (all product types)
-  archive/                         superseded layout drafts, kept for reference only
-rules/
-  writing-style-rules.md           copy rules: no dashes, banned phrases, US spelling, tone
-  stone-labeling-rules.md          rules for labeling lab grown / natural / moissanite / colored gemstones
-shop-copy/
-  title-announcement-about.md      approved shop-level copy: tagline, announcement, About page
-strategy/
-  conversion-priorities.md         conversion-first priority framework
-  competitor-teardown.md           teardown of 4 reference shops
-  shop-audit.md                    audit of the live LucentCaratLab shop
-  benchmark-comparison.md          live benchmark pull vs the 4 competitor shops
-  shop-improvement-checklist.md    week-by-week improvement checklist
-reference/
-  reusable-extras.md               FAQ block, review message, thank-you card, attributes cheat sheet
+INSTRUCTIONS.md      the single file to follow for all listing and copy work
+strategy/             background and planning, not instructions, still active
+  conversion-priorities.md
+  competitor-teardown.md
+  shop-audit.md
+  benchmark-comparison.md
+  shop-improvement-checklist.md
+archive/              superseded source docs, folded into INSTRUCTIONS.md, kept for history only
+  listing-format/
+  rules/
+  shop-copy/
+  reference/
 ```
 
-## Where to start
-
-- **Writing a listing?** Start with `listing-format/universal-listing-format.md`, then check `rules/writing-style-rules.md` and `rules/stone-labeling-rules.md` before finalizing.
-- **Writing shop-level copy** (tagline, announcement, About)? Use `shop-copy/title-announcement-about.md`.
-- **Planning shop strategy or reviewing priorities?** Everything is in `strategy/`.
-- **Need FAQ text, review message, or the attributes cheat sheet?** `reference/reusable-extras.md`.
-
 ## Key open items
+
+Also tracked in `INSTRUCTIONS.md` section 0.
 
 - Jay confirmations outstanding: lab grown status, IGI certification, loose-stone returns policy, large-carat sourcing viability
 - Shop-level DDP status unresolved

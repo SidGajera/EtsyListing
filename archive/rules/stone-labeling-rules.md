@@ -1,3 +1,5 @@
+> ARCHIVED: superseded by INSTRUCTIONS.md at repo root. Kept for history only.
+
 STONE LABELING RULES — locked by Jay, Aug 10, 2026. Applies to titles, tags, materials, attributes, descriptions, FAQs and shop copy.
 
 1. NEVER AUTO-LABEL A DIAMOND AS LAB GROWN.

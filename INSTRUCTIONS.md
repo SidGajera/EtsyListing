@@ -1,11 +1,31 @@
 # LUCENT CARAT LAB — LISTING INSTRUCTIONS (single source of truth)
 
+**Version:** 1.0
+**Last updated:** August 22, 2026
+
 This is the one file to follow for every listing, every piece of shop copy, and
 every buyer-facing message for LucentCaratLab. If anything in `archive/` or
 elsewhere in this repo conflicts with this file, this file wins.
 
 Do not publish anything until every item in section 0 is resolved for that
 specific listing.
+
+## How this file gets updated
+
+1. Every rule change, addition, or correction is made directly in this file,
+   in the numbered section it belongs to. Never create a new file for a rule
+   change, and never leave the old wording in place alongside the new.
+2. Bump the version number above: patch (1.0 → 1.1) for a wording fix or
+   clarification, major (1.0 → 2.0) for a rule that changes what gets
+   published (e.g. warranty length, returns window, a new banned phrase).
+3. Update "Last updated" to the date of the change.
+4. Add one line to `CHANGELOG.md` at the repo root describing what changed
+   and why, newest entry on top.
+5. Commit with a message that names the section changed, e.g.
+   `Update section 9: add "elevate your space" to banned phrases`.
+
+This keeps every change visible in one diff and one changelog line, instead
+of scattered across files.
 
 ---
 
